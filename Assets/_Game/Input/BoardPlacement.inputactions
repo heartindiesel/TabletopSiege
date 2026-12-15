@@ -1,0 +1,114 @@
+{
+  "name": "BoardPlacement",
+  "maps": [
+    {
+      "name": "Placement",
+      "id": "24f14ffa-9c1e-4cc4-959c-fa0a02077c97",
+      "actions": [
+        {
+          "name": "Move",
+          "type": "Button",
+          "id": "7a5d487d-c677-438a-8b49-be02ad5a5e66",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Turn",
+          "type": "Value",
+          "id": "fc3d46c2-20b6-4336-a453-45925e4915ba",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Confirm",
+          "type": "Button",
+          "id": "436e938c-b787-4f2a-924d-8cd33c01ba71",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Reopen",
+          "type": "Button",
+          "id": "b614cb22-4363-475b-b904-89b7129d9f26",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Tracked",
+          "type": "Button",
+          "id": "9d5305a6-8837-46c1-bec1-168baf117e09",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "46ae2622-0ecd-4b3d-8fe6-20b8cd27cdd8",
+          "path": "<XRController>{RightHand}/gripPressed",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Move",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "34fbeb99-4601-441a-9c90-fad4edb02b02",
+          "path": "<XRController>{RightHand}/primary2DAxis",
+          "interactions": "",
+          "processors": "stickDeadzone",
+          "groups": "",
+          "action": "Turn",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4b50279a-d469-4583-a0bd-c1ea96f7e582",
+          "path": "<XRController>{RightHand}/primaryButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Confirm",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "14b5e8d9-0c91-4c56-9695-6c9a5f436a78",
+          "path": "<XRController>{RightHand}/secondaryButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Reopen",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "c975af1f-a1db-4ccd-87ca-8a7da060e4c0",
+          "path": "<XRController>{RightHand}/isTracked",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Tracked",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

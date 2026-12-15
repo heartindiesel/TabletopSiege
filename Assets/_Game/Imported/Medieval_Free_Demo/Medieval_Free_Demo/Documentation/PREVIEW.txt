@@ -1,0 +1,141 @@
+Medieval Icons - Free Demo - Filename and category inventory
+
+01_swords_blades - Swords and Blades
+item_arming_sword.png
+
+02_axes_maces - Axes and Maces
+item_battle_axe.png
+
+03_polearms - Polearms
+item_spear.png
+
+04_bows_crossbows - Bows and Crossbows
+item_shortbow.png
+
+05_shields - Shields
+item_round_shield.png
+
+06_helmets - Helmets
+item_knight_helmet.png
+
+07_armor - Armor
+item_breastplate.png
+
+08_clothing - Clothing
+item_peasant_tunic.png
+
+09_accessories - Accessories
+item_leather_belt.png
+
+10_mounts_tack - Mounts and Tack
+item_riding_horse.png
+
+11_carts_transport - Carts and Transport
+item_hand_cart.png
+
+12_siege_equipment - Siege Equipment
+item_catapult.png
+
+13_castle_structures - Castle Structures
+item_castle_keep.png
+
+14_village_buildings - Village Buildings
+item_timber_cottage.png
+
+15_trade_stalls - Trade Stalls
+item_fruit_stall.png
+
+16_agriculture_tools - Agriculture Tools
+item_hoe.png
+
+17_crops_produce - Crops and Produce
+item_wheat_bundle.png
+
+18_livestock - Livestock
+item_cow.png
+
+19_food_drinks - Food and Drinks
+item_bread_loaf.png
+
+20_timber_crafting - Timber and Crafting
+item_wood_log.png
+
+21_smithing - Smithing
+item_anvil.png
+
+22_mining_resources - Mining Resources
+item_stone_chunk.png
+
+23_construction_materials - Construction Materials
+item_stone_bricks.png
+
+24_alchemy_potions - Alchemy and Potions
+item_healing_potion.png
+
+25_magic_equipment - Magic Equipment
+item_wizard_staff.png
+
+26_fantasy_creatures - Fantasy Creatures
+item_young_dragon.png
+
+27_forest_nature - Forest and Nature
+item_oak_tree.png
+
+28_dungeon_objects - Dungeon Objects
+item_iron_gate.png
+
+29_containers_storage - Containers and Storage
+item_wooden_chest.png
+
+30_treasure_currency - Treasure and Currency
+item_gold_coin.png
+
+31_quests_relics - Quests and Relics
+item_quest_scroll.png
+
+32_camp_travel - Camp and Travel
+item_traveler_tent.png
+
+33_royal_symbols - Royal Symbols and Banners
+item_royal_banner.png
+
+34_navigation - Navigation UI
+ui_arrow_up.png
+
+35_actions - Actions UI
+ui_confirm.png
+
+36_inventory_crafting - Inventory and Crafting UI
+ui_inventory.png
+
+37_combat_defense - Combat and Defense UI
+ui_attack.png
+
+38_survival_stats - Survival and Stats UI
+ui_health.png
+
+39_progression_rewards - Progression and Rewards UI
+ui_rebirth.png
+
+40_quests_exploration - Quests and Exploration UI
+ui_quest.png
+
+41_kingdom_management - Kingdom Management UI
+ui_population.png
+
+42_trading_economy - Trading and Economy UI
+ui_shop.png
+
+43_social_guilds - Social and Guilds UI
+ui_friends.png
+
+44_magic_skills - Magic and Skills UI
+ui_mana.png
+
+45_settings_accessibility - Settings and Accessibility UI
+ui_settings.png
+
+46_core_game_ui - Core Game UI
+ui_rebirth_alt.png
+
+Color and grayscale use the same names and categories. Read README.txt for folder views.

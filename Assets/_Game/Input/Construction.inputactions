@@ -1,0 +1,114 @@
+{
+  "name": "Construction",
+  "maps": [
+    {
+      "name": "Construction",
+      "id": "163d2174-68f2-4226-970c-c9eb2269737d",
+      "actions": [
+        {
+          "name": "Select",
+          "type": "Button",
+          "id": "f9eaa36c-d676-4f86-b83b-b68cdb6b0189",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Place",
+          "type": "Button",
+          "id": "fe1ab01c-0de2-46a3-ba07-013b9b9a34a7",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Cancel",
+          "type": "Button",
+          "id": "eab4da59-faf4-470f-abd3-3c67a805729b",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Tracked",
+          "type": "Button",
+          "id": "994f8d01-465f-4213-ab15-2f5e9da7f695",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "SelectArcher",
+          "type": "Button",
+          "id": "58e1f951-59d0-470a-97d5-5e01c86be374",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "df50da09-326a-4cde-ac13-d11ac360d0fa",
+          "path": "<XRController>{LeftHand}/primaryButton",
+          "action": "Select",
+          "processors": "",
+          "interactions": "",
+          "groups": "",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "2e4cbf81-c50a-49b1-a646-bb290e847e2c",
+          "path": "<XRController>{RightHand}/triggerPressed",
+          "action": "Place",
+          "processors": "",
+          "interactions": "",
+          "groups": "",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "70bcab4a-35fe-4de8-a9bd-b69a91828d3d",
+          "path": "<XRController>{LeftHand}/gripPressed",
+          "action": "Cancel",
+          "processors": "",
+          "interactions": "",
+          "groups": "",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "6b6a9d00-786a-459b-95bb-5edc6cd1a9db",
+          "path": "<XRController>{RightHand}/isTracked",
+          "action": "Tracked",
+          "processors": "",
+          "interactions": "",
+          "groups": "",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "766799d3-edea-489e-b301-d059010c7b97",
+          "path": "<XRController>{LeftHand}/secondaryButton",
+          "action": "SelectArcher",
+          "processors": "",
+          "interactions": "",
+          "groups": "",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

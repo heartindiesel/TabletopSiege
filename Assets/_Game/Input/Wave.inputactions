@@ -1,0 +1,34 @@
+{
+  "name": "Wave",
+  "maps": [
+    {
+      "name": "Wave",
+      "id": "0e6ec268-6670-4b4a-90b8-5cdb6807c119",
+      "actions": [
+        {
+          "name": "Start",
+          "type": "Button",
+          "id": "489d6a0b-1f01-4077-9170-bc9c1412e121",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "00d6b926-4e54-4fe4-ab41-361b1e9930e8",
+          "path": "<XRController>{LeftHand}/triggerPressed",
+          "action": "Start",
+          "processors": "",
+          "interactions": "",
+          "groups": "",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}
